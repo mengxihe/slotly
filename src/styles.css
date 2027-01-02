@@ -864,6 +864,7 @@ a.coffee.text-btn:hover { color: var(--ink); }
   .about { order: 1; flex: 1 0 auto; }
   .inspector > .next-foot { display: none; }
   .modules > .next-foot { display: grid; }
+  .panel-scroll { overflow: visible; overscroll-behavior: auto; }   /* the page scrolls here, not the panel */
 }
 @media (max-width: 1120px) {
   .brand-by { display: none; }
