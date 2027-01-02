@@ -41,7 +41,7 @@ With [your own copy](docs/self-hosting.md) and a Klipper printer, Slotly prints 
 You need [Node.js](https://nodejs.org) 22.13 or newer.
 
 ```sh
-git clone https://github.com/breadowners/slotly.git
+git clone https://github.com/mengxihe/slotly.git
 cd slotly
 npm install
 npm run dev
@@ -55,6 +55,6 @@ Then open http://localhost:5173. [Connect your printer, PrusaSlicer and the libr
 - [Reference](docs/reference.md): features, mouse and keyboard, printers, limits and files
 - [Development](docs/development.md): scripts, tests and a map of the code
 - [Contributing](CONTRIBUTING.md)
-- [Report a problem or suggest something](https://github.com/breadowners/slotly/issues)
+- [Report a problem or suggest something](https://github.com/mengxihe/slotly/issues)
 
 Slotly is free. If it is useful to you, you can [buy me a coffee](https://ko-fi.com/mengxihe).

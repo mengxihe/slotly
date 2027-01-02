@@ -63,7 +63,7 @@ async function release() {
  // `git archive`, which the home server builds from, writes the commit into version.txt (.gitattributes); a checkout asks git.
  let made = ''; try { made = readFileSync('version.txt', 'utf8').trim(); if (made.startsWith('$')) made = execFileSync('git', ['log', '-1', '--format=%h %cs'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch { made = ''; }
  let stars = 0; try {
-  const token = process.env.GITHUB_TOKEN, r = await fetch('https://api.github.com/repos/breadowners/slotly', { headers: { 'User-Agent': 'slotly-build', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, signal: AbortSignal.timeout(5000) });
+  const token = process.env.GITHUB_TOKEN, r = await fetch('https://api.github.com/repos/mengxihe/slotly', { headers: { 'User-Agent': 'slotly-build', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, signal: AbortSignal.timeout(5000) });
   const n = r.ok ? (await r.json() as { stargazers_count?: unknown }).stargazers_count : 0; if (Number.isInteger(n)) stars = n as number;
  } catch { /* no network: no number */ }
  const [commit = '', date = ''] = made.split(' ');

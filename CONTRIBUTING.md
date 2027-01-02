@@ -5,7 +5,7 @@ Thanks for your interest in contributing to Slotly! Whether you are adding a pri
 ## Development Setup
 
 ```sh
-git clone https://github.com/breadowners/slotly.git
+git clone https://github.com/mengxihe/slotly.git
 cd slotly
 npm install
 npm run dev

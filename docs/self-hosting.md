@@ -23,7 +23,7 @@ The website [slotly-app.pages.dev](https://slotly-app.pages.dev) needs none of t
 ## 1. Run Slotly Locally (2 Minutes)
 
 ```sh
-git clone https://github.com/breadowners/slotly.git
+git clone https://github.com/mengxihe/slotly.git
 cd slotly
 npm install
 npm run dev
